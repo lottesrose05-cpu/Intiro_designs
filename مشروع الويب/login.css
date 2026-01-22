@@ -1,0 +1,72 @@
+body{
+    background-image:url(shop.jpg);
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat; /*jلمنع الصوره من التكرار لملئ الصفحه */
+    background-size: cover; /* لجعل الصوره تملئ الشاشه*/
+   background-attachment: fixed;  /*لممنع الصوره من التحرك */
+    background-color: rgba(0, 0, 0, 0.773);
+    color: rgb(2, 19, 19); /* لالوان النص التي  ضمن البدي أي النصوص التي داخله فقط*/
+/*نضيف كلمه فورم لتضمين التعديلات داخل الفورم فقط */
+}
+ form{
+    background-attachment: fixed;
+    background-color:transparent; /* لون خلفيه الفورم فقط*/
+    border: 1px solid rgba(0, 0, 0, 0.174); /*بالترتيب اولا  النص الاول يعني عرص اخلفيه لون الفورم
+    الثانيه نوع حواف الفورم الأخيره للون الفورم*/
+    margin: 200px auto; /* الأولى للمسافه الأسفل و الأعلى لأن الجهاز لا يعلم أرتفاع شاشه الجهاز
+    الثانيه خاصيه  الأفتراضيه لجعل مسافه العرض تلقائي لان الجهاز يعلم كم عرض الشاشه */
+    width: 300px; /*عرض الخلفيه السوداء */
+    padding: 0px 20px; /* للمسافه بين المدخلات والخلفيه السوداء الاولى صفر لان المسافه الاعلى و الاسفل مناسب 
+    الثانيه للعرض المسافه بين المدخلات و الخلفيه السوداء*/
+    text-align: center; /*لجعل النص  الخارج من المدخلات في الوسط */
+    border-radius: 20px; /* لقص الحواف الزائده لمنح منظر مريح للعين*/
+    color: rgb(247, 254, 254); /* لتغير الالوان النص التي خارج المدخلات*/
+    backdrop-filter: blur(15px); /* لمنح خلفيه الفورم الشكل الضبابي*/
+    font-family: sans-serif; /* خاصيه لجعل النص بدون حواف مزعجه*/
+    background-attachment: fixed; /* لجعل مربع النص غير قابل للتحرك*/
+}
+input{
+    width: 200px; /* عرض مربعات الادخال*/
+    padding: 10px; /*  العرض داخل مربعات الادخال*/
+    margin: 12px 0; /* المسافات خارج مربعات الادخال الأول من الاعلى و الاسفل
+    و الثانيه من اليمين و اليسار*/
+    border-radius: 20px; /*خاصيه لجعل النص بدون حواف مزعجه */
+    background-color: transparent;/* لجعل المدخلات شفافه*/
+    color: azure;
+    border: 1px solid #ffffff94;
+    outline: none;/* عند الضغط على المدخلات يجعلها بدون اظهار الحواف*/
+}
+input::placeholder{
+    color: azure;
+    opacity: 0.7; /* لتعديل لون النص */
+}
+a{
+    color: azure;/* لتغير لون الرابط*/
+}
+button{
+    width: 230px; /* عرض زر الارسال*/
+    padding: 10px; /* المسافه بين زر الارسال و المدخلات*/
+    border-radius: 20px;
+    background-color: rgb(249, 252, 255);
+    color: black;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+ p{
+    padding-top: 10px;
+    font-size: 15px;
+ }
+ button:hover{
+background-color: rgb(107, 100, 206);
+color: azure;
+ }
+ a:hover{
+    color: rgb(133, 115, 221);
+ }

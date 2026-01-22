@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inteior Design</title>
+</head>
+<link rel="stylesheet" href="Inteior Design.css">
+<body>
+    <header>
+        <div id="start_header">
+       <div class="logo"><h3>Int<span>ei</span>or De<span>ig</span>n</h3></div>
+       <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#designs">Design</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+       </nav>  
+        </div>
+        <div id="end_header">
+            <form action="#" method="get">
+        <input type="search" name="search" placeholder="search a Design">
+           </form>
+           <a href="#login">Login</a>
+        </div>
+    </header>
+     <main>
+            <h1>The Best Design You Ever See</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam in molestiae at eveniet corporis necessitatibus sunt.</p>
+
+        </main>
+        <div class="cotainer">
+        <div class="card"></div>
+        </div>
+</body>
+</html>
